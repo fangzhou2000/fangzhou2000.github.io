@@ -197,3 +197,38 @@ span.highlight {
   font-weight: 500;
   line-height: 1.6;
 }
+
+.internships-section {
+  padding: 20px;
+}
+
+.internships-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.internship-entry {
+  text-align: center;
+}
+
+.internship-logo-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+}
+
+.internship-logo {
+  display: block;
+  width: auto;
+  max-width: min(160px, 100%);
+  max-height: 80px;
+  height: auto;
+  object-fit: contain;
+}
+
+.internship-date {
+  margin: 12px 0 0;
+}
